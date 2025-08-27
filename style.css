@@ -1,0 +1,45 @@
+body {
+  font-family: 'Tahoma', sans-serif;
+  background: #658bdf;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+#chat-box {
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  padding: 10px;
+  height: 300px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #cccccc;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background-color: #0051ff;
+  color: white;
+  cursor: pointer;
+}
+
+button:nth-child(3) {
+  background-color: #e91e1e;
+}
